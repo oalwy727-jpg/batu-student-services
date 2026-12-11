@@ -1,3 +1,5 @@
+@import url('https://googleapis.com');
+
 * {
     margin: 0;
     padding: 0;
@@ -14,11 +16,12 @@ body {
 .navbar {
     background-color: #0d47a1;
     color: white;
-    padding: 15px 30px;
+    padding: 15px 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
+    gap: 15px;
 }
 
 .logo {
@@ -31,27 +34,96 @@ body {
     list-style: none;
     display: flex;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 8px;
 }
 
 .nav-links a {
+    display: inline-block;
     color: white;
     text-decoration: none;
-    font-size: 15px;
-    padding: 6px 10px;
-    border-radius: 5px;
-    transition: background 0.3s;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 14px;
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 20px;
+    transition: all 0.25s ease;
 }
 
-.nav-links a:hover, .nav-links a.active {
+.nav-links a:hover {
     background-color: #1976d2;
+    border-color: #ffffff;
+}
+
+.nav-links a.active {
+    background-color: #ffca28;
+    color: #0d47a1;
+    border-color: #ffca28;
 }
 
 .hero {
     background: linear-gradient(135deg, #1565c0, #42a5f5);
     color: white;
     text-align: center;
-    padding: 70px 20px;
+    padding: 60px 20px;
+}
+
+.hero-signature {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    background: rgba(13, 71, 161, 0.35);
+    padding: 10px 25px;
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    margin-bottom: 20px;
+}
+
+.classic-signature {
+    font-family: 'Great Vibes', cursive;
+    font-size: 34px;
+    color: #ffca28;
+    letter-spacing: 1.5px;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.palestine-flag {
+    width: 48px;
+    height: 30px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 3px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+    animation: seaWave 2.5s ease-in-out infinite;
+    transform-origin: left center;
+}
+
+.flag-black { background: #000000; height: 33.33%; width: 100%; }
+.flag-white { background: #ffffff; height: 33.33%; width: 100%; }
+.flag-green { background: #007a3d; height: 33.34%; width: 100%; }
+.flag-triangle {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-top: 15px solid transparent;
+    border-bottom: 15px solid transparent;
+    border-left: 22px solid #ce1126;
+}
+
+@keyframes seaWave {
+    0%, 100% {
+        transform: perspective(150px) rotateY(0deg) skewY(0deg);
+    }
+    25% {
+        transform: perspective(150px) rotateY(15deg) skewY(-3deg);
+    }
+    75% {
+        transform: perspective(150px) rotateY(-15deg) skewY(3deg);
+    }
 }
 
 .hero h1 {
@@ -106,11 +178,6 @@ body {
     padding: 25px;
     border-radius: 10px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
-    transition: transform 0.2s;
-}
-
-.card:hover {
-    transform: translateY(-5px);
 }
 
 .card h3 {
