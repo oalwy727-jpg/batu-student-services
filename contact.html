@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BATU Student Marketplace - Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">BATU Services</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="service-details.html">Details</a></li>
+                <li><a href="request.html">Request</a></li>
+                <li><a href="offer-service.html">Offer Service</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="providers.html">Top Students</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Contact Platform Support</h2>
+        <p style="text-align: center; margin-bottom: 20px;">Have a question or suggestion? Send a message to the student admin team.</p>
+
+        <form onsubmit="handleFormSubmit(event, 'contactSuccess')">
+            <div class="form-group">
+                <label>Your Name *</label>
+                <input type="text" required placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <label>Email Address *</label>
+                <input type="email" required placeholder="Enter your email">
+            </div>
+
+            <div class="form-group">
+                <label>Message *</label>
+                <textarea rows="4" required placeholder="Write your message here..."></textarea>
+            </div>
+
+            <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+        </form>
+
+        <div id="contactSuccess" style="display: none; max-width: 600px; margin: 20px auto; padding: 20px; background: #e8f5e9; color: #2e7d32; border: 1px solid #2e7d32; border-radius: 8px; text-align: center; font-weight: bold;">
+            ✅ Thank you! Your message has been sent to the support team.
+        </div>
+    </main>
+
+    <footer>
+        <p>Web Development I Project - Borg El Arab Technological University</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

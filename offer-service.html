@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BATU Student Marketplace - Offer a Service</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">BATU Services</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="service-details.html">Details</a></li>
+                <li><a href="request.html">Request</a></li>
+                <li><a href="offer-service.html" class="active">Offer Service</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="providers.html">Top Students</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Offer Your Own Service</h2>
+        <p style="text-align: center; margin-bottom: 20px;">Have a skill? List your service for fellow BATU students.</p>
+
+        <form onsubmit="handleFormSubmit(event, 'offerSuccess')">
+            <div class="form-group">
+                <label>Student Name *</label>
+                <input type="text" required placeholder="Enter your full name">
+            </div>
+
+            <div class="form-group">
+                <label>Service Title *</label>
+                <input type="text" required placeholder="e.g., Python Programming Help">
+            </div>
+
+            <div class="form-group">
+                <label>Category *</label>
+                <select required>
+                    <option value="">-- Select Category --</option>
+                    <option value="tutoring">Tutoring</option>
+                    <option value="design">Graphic Design</option>
+                    <option value="printing">Printing & Reports</option>
+                    <option value="coding">Programming</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Price (in EGP) *</label>
+                <input type="number" required placeholder="e.g., 50">
+            </div>
+
+            <div class="form-group">
+                <label>Service Description *</label>
+                <textarea rows="4" required placeholder="Explain what you offer..."></textarea>
+            </div>
+
+            <button type="submit" class="btn" style="width: 100%;">Publish Service</button>
+        </form>
+
+        <div id="offerSuccess" style="display: none; max-width: 600px; margin: 20px auto; padding: 20px; background: #e8f5e9; color: #2e7d32; border: 1px solid #2e7d32; border-radius: 8px; text-align: center; font-weight: bold;">
+            ✅ Your service has been submitted for review and will appear in the marketplace soon!
+        </div>
+    </main>
+
+    <footer>
+        <p>Web Development I Project - Borg El Arab Technological University</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

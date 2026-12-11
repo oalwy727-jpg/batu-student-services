@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BATU Student Marketplace - Request Service</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">BATU Services</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="service-details.html">Details</a></li>
+                <li><a href="request.html" class="active">Request</a></li>
+                <li><a href="offer-service.html">Offer Service</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="providers.html">Top Students</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Request a Student Service</h2>
+        
+        <form onsubmit="handleFormSubmit(event, 'requestSuccess')">
+            <div class="form-group">
+                <label>Your Full Name *</label>
+                <input type="text" required placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <label>University Email or Phone *</label>
+                <input type="text" required placeholder="e.g., student@batu.edu.eg">
+            </div>
+
+            <div class="form-group">
+                <label>Select Service *</label>
+                <select required>
+                    <option value="">-- Choose a service --</option>
+                    <option value="tutoring">Web & C++ Tutoring</option>
+                    <option value="design">Graphic Design & Logos</option>
+                    <option value="printing">3D Printing & Reports</option>
+                    <option value="coding">HTML & CSS Website Help</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Additional Details *</label>
+                <textarea rows="4" required placeholder="Describe what you need..."></textarea>
+            </div>
+
+            <button type="submit" class="btn" style="width: 100%;">Submit Request</button>
+        </form>
+
+        <!-- رسالة النجاح المخفية (تظهر عند الإرسال) -->
+        <div id="requestSuccess" style="display: none; max-width: 600px; margin: 20px auto; padding: 20px; background: #e8f5e9; color: #2e7d32; border: 1px solid #2e7d32; border-radius: 8px; text-align: center; font-weight: bold;">
+            ✅ Your service request has been submitted successfully! The provider will contact you soon.
+        </div>
+    </main>
+
+    <footer>
+        <p>Web Development I Project - Borg El Arab Technological University</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

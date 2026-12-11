@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BATU Student Marketplace - Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">BATU Services</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="service-details.html">Details</a></li>
+                <li><a href="request.html">Request</a></li>
+                <li><a href="offer-service.html">Offer Service</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="providers.html">Top Students</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Available Student Services</h2>
+
+        <div style="display: flex; gap: 15px; justify-content: center; margin-bottom: 30px; flex-wrap: wrap;">
+            <input type="text" id="searchInput" onkeyup="filterServices()" placeholder="Search by service name..."
+                style="padding: 12px; width: 300px; border: 1px solid #ccc; border-radius: 6px; font-size: 16px;">
+
+            <select id="categoryFilter" onchange="filterServices()"
+                style="padding: 12px; width: 220px; border: 1px solid #ccc; border-radius: 6px; font-size: 16px;">
+                <option value="all">All Categories</option>
+                <option value="tutoring">Tutoring</option>
+                <option value="design">Graphic Design</option>
+                <option value="printing">Printing & Reports</option>
+                <option value="coding">Programming</option>
+            </select>
+        </div>
+
+        <div class="cards-container" id="servicesList">
+            <div class="card service-item" data-category="tutoring">
+                <h3>Web & C++ Tutoring</h3>
+                <p><strong>Category:</strong> Tutoring</p>
+                <p>One-on-one help with programming basics and assignments.</p>
+                <span class="price">50 EGP / hour</span><br><br>
+                <a href="service-details.html" class="btn">View Details</a>
+            </div>
+
+            <div class="card service-item" data-category="design">
+                <h3>Graphic Design & Logos</h3>
+                <p><strong>Category:</strong> Graphic Design</p>
+                <p>Professional posters, presentations, and club logos.</p>
+                <span class="price">100 EGP</span><br><br>
+                <a href="service-details.html" class="btn">View Details</a>
+            </div>
+
+            <div class="card service-item" data-category="printing">
+                <h3>3D Printing & Reports</h3>
+                <p><strong>Category:</strong> Printing & Reports</p>
+                <p>Fast printing and formatting for university engineering reports.</p>
+                <span class="price">30 EGP</span><br><br>
+                <a href="service-details.html" class="btn">View Details</a>
+            </div>
+
+            <div class="card service-item" data-category="coding">
+                <h3>HTML & CSS Website Help</h3>
+                <p><strong>Category:</strong> Programming</p>
+                <p>Debugging layouts and fixing responsive design issues.</p>
+                <span class="price">80 EGP</span><br><br>
+                <a href="service-details.html" class="btn">View Details</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Web Development I Project - Borg El Arab Technological University</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
